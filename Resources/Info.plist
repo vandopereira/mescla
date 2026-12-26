@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Mescla</string>
+<key>CFBundleDisplayName</key><string>Mescla</string>
+<key>CFBundleExecutable</key><string>Mescla</string>
+<key>CFBundleIdentifier</key><string>io.github.vandopereira.mescla</string>
+<key>CFBundleIconFile</key><string>Mescla</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleDevelopmentRegion</key><string>pt</string>
+<key>CFBundleLocalizations</key><array><string>pt</string></array>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSRemovableVolumesUsageDescription</key><string>Para ler e copiar as pastas que escolheres nos discos externos.</string>
+<key>NSNetworkVolumesUsageDescription</key><string>Para ler e copiar as pastas que escolheres nos discos de rede.</string>
+<key>NSDesktopFolderUsageDescription</key><string>Para ler e copiar as pastas que escolheres na Secretária.</string>
+<key>NSDocumentsFolderUsageDescription</key><string>Para ler e copiar as pastas que escolheres em Documentos.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>Para ler e copiar as pastas que escolheres em Transferências.</string>
+</dict></plist>
