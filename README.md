@@ -2,6 +2,8 @@
 
 App de Mac para copiar uma pasta para outro disco **mesclando** com o que já lá está. O Finder oferece "Substituir", que apaga a pasta de destino; o Mescla copia só o que falta.
 
+![Janela do Mescla depois de analisar duas pastas](docs/tela.png)
+
 ## Como funciona
 
 1. Arrasta a pasta de origem e o disco (ou a pasta) de destino. O app mostra o caminho exato onde vai mesclar.
