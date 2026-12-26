@@ -95,6 +95,7 @@ public struct CopyProgress: Sendable {
     public var filesDone = 0
     public var filesTotal = 0
     public var current = ""
+    public init() {}
 }
 
 public struct CopyReport: Sendable {
