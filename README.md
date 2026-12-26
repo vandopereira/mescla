@@ -29,14 +29,19 @@ Se o app for forçado a fechar durante uma cópia, pode sobrar um arquivo oculto
 
 Precisa do macOS 13 ou mais recente. Funciona em Apple Silicon e Intel.
 
-Baixa o `Mescla.zip` em [Releases](../../releases/latest), abre-o e arrasta o app para Aplicações. O app não é notarizado pela Apple, por isso o macOS bloqueia a primeira abertura: vai a **Ajustes do Sistema > Privacidade e Segurança** e clica em **Abrir Mesmo Assim**.
-
-Ou compila tu mesmo, com as ferramentas do Xcode instaladas:
+Com as ferramentas do Xcode instaladas:
 
 ```bash
+git clone https://github.com/vandopereira/mescla.git
+cd mescla
 ./scripts/build-app.sh
-open dist/Mescla.app
+cp -R dist/Mescla.app /Applications/
+open /Applications/Mescla.app
 ```
+
+Quando houver uma versão em [Releases](../../releases), também podes baixar o `Mescla.zip` pronto. O app não é notarizado pela Apple, por isso o macOS bloqueia a primeira abertura do app baixado: vai a **Ajustes do Sistema > Privacidade e Segurança** e clica em **Abrir Mesmo Assim**.
+
+Para publicar uma versão, envia uma etiqueta: `git tag v1.0.0 && git push origin v1.0.0`. O GitHub compila, testa e cria a release.
 
 ## Desenvolvimento
 
